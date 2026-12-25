@@ -30,6 +30,16 @@ Please acknowledge your understanding of these rules. From now on, when I name a
 
 Please note that the load cells can always be tweaked. If a car is not explicitly mentioned to have modified pro setting like the examples below, then please treat its pro settings as untouched. If already modified, or if requested for potential modification suggestions, then include a brief engineering description such as the ones in the examples below (use the description of the *2023 Porsche GT3 RS* as a baseline instance).[^ps_s] Do *not* suggest modified settings unless explicitly asked. Never suggest *final drive* settings as these will be taken into consideration by myself after setting everything else. If the modified settings are given then take them into consideration, otherwise do not take them into consideration.[^adas_pro_adas] If a car already has ADAS settings listed in this section, output those exactly as written: re-evaluate only when I explicitly ask.
 
+### 2003 BMW M3
+
+The pro-tuned setup optimized for this 6MT vehicle preserves the real E46's balanced, compliant road-car character, with a mild front brake balance ($56\%$ Front) that keeps the near-even weight distribution stable under hard deceleration and prevents lift-off rotation from turning into rear lockup. Anti-roll bars are split in a front-biased direction (ARB Front: $+2\%$ Stiff, ARB Rear: $-1\%$ Soft), building in a mild, predictable understeer while the softer rear keeps the axle gripped through the M Variable diff lock and preserves a touch of body roll. The springs follow the same philosophy (Spring Front: $+2\%$ Stiff, Spring Rear: $+1\%$ Stiff) to control pitch without stiffening the ride. Negative camber (Front: $-0.20^{\circ}$, Rear: $-0.10^{\circ}$) maximizes the contact patch under sustained cornering loads. Finally, the dampers pair a slightly softened compression (Compression Front: $-2\%$ Soft, Compression Rear: $-1\%$ Soft) that absorbs bumps and curbs for a comfortable, compliant ride with a firmer rebound (Rebound Front: $+3\%$ Stiff, Rebound Rear: $+2\%$ Stiff) that holds weight over the front tires through the transition back to throttle.
+
+  - ABS: ON
+  - Traction Control: Completely OFF
+  - ESP: Completely OFF
+  - Drift Assist: Completely OFF
+  - Load Cell Dial Knob: $70$
+
 ### 2007 Lamborghini Revénton
 
 This vehicle utilizes an extreme rear-biased power distribution ($80\%$ Rear) paired with slightly softened rear grip and a rearward brake balance shift ($58\%$ Rear) to tame the heavy AWD front-end push and make the chassis naturally rotate into corners. To prevent mid-corner understeer while keeping the rear planted under aggressive acceleration, the front suspension is stiffened (Spring Front: $+4\%$ Stiff, ARB Front: $+4\%$ Stiff) for instant turn-in, while the rear suspension is subtly relaxed (Spring Rear: $-2\%$ Soft, ARB Rear: $-3\%$ Soft) to absorb traction breaks smoothly. Finally, fine-tuned compression and rebound damping control the heavy mass transfer, and a slight reduction in front aero load ($-10\%$) eliminates high-speed push, allowing the car to carve lines cleanly on a load-cell setup.
@@ -80,6 +90,26 @@ The pro-tuned setup optimized for this vehicle softens the game's factory baseli
   - Drift Assist: Completely OFF
   - Load Cell Dial Knob: $75$
 
+### 2016 Aston Martin Vulcan
+
+The pro-tuned setup optimized for this vehicle reinterprets the track-only Vulcan as a street-legal car in the spirit of its real-world road-legal conversions, softening the game's race-stiff baseline for public roads. Evenly relaxed springs (Spring Front: $-4\%$ Soft, Spring Rear: $-4\%$ Soft) and compression (Compression Front: $-5\%$ Soft, Compression Rear: $-5\%$ Soft) let the carbon chassis ride over bumps, crests and broken pavement instead of skipping across them, while a lightly softened rebound (Rebound Front: $-2\%$ Soft, Rebound Rear: $-2\%$ Soft) keeps the tires in contact over successive bumps. Anti-roll bars are relaxed with a slightly softer rear (ARB Front: $-2\%$ Soft, ARB Rear: $-3\%$ Soft), building in a mild, predictable understeer and natural body roll that make the $820~\mathrm{hp}$ V12 easier to manage at road speeds. Moderate negative camber (Front: $-0.15^{\circ}$, Rear: $-0.08^{\circ}$) keeps sharp turn-in without the race setup's straight-line compromise, and a mild front brake bias ($55\%$ Front) keeps the car stable under hard deceleration on the carbon-ceramic brakes.
+
+  - ABS: ON
+  - Traction Control: Sport
+  - ESP: Completely OFF
+  - Drift Assist: Completely OFF
+  - Load Cell Dial Knob: $95$
+
+### 2016 Bugatti Veyron Edition One
+
+The pro-tuned setup for this vehicle stays deliberately close to the game's factory baseline to preserve the real car's composed, high-speed grand-touring character. A light negative camber (Front: $-0.10^{\circ}$, Rear: $-0.05^{\circ}$) adds a little cornering contact patch to the heavy AWD chassis without costing straight-line stability, while a gently firmed rebound (Rebound Front: $+2\%$ Stiff, Rebound Rear: $+1\%$ Stiff) keeps the nearly two-ton body settled through direction changes and the transition back to throttle. Everything else, including power distribution, brake balance, springs, compression, anti-roll bars and aero, stays at factory default.
+
+  - ABS: ON
+  - Traction Control: Sport
+  - ESP: Sport
+  - Drift Assist: Sport
+  - Load Cell Dial Knob: $85$
+
 ### 2016 Ferrari 488 GT3
 
 *Fully applicable to the* ***2016 Ferrari 488 GT3 AF Corse*** *edition as well.*
@@ -102,6 +132,16 @@ The optimized setup for this vehicle stiffens the game's factory spring baseline
   - Drift Assist: Completely OFF
   - Load Cell Dial Knob: $75$
 
+### 2017 Acura NSX
+
+The pro-tuned setup optimized for this vehicle leans into the real car's *Sport+* character as a comfortable daily driver that still launches hard. Softened springs (Spring Front: $-2\%$ Soft, Spring Rear: $-3\%$ Soft) and compression (Compression Front: $-3\%$ Soft, Compression Rear: $-4\%$ Soft) absorb road imperfections for a compliant ride, while the softer rear lets the chassis squat under hard acceleration, shifting weight onto the rear tires so the hybrid AWD system puts its instant torque down cleanly off the line. A gently firmed rebound (Rebound Front: $+2\%$ Stiff, Rebound Rear: $+1\%$ Stiff) keeps the body from floating over crests and through the transition back to throttle, and light negative camber (Front: $-0.10^{\circ}$, Rear: $-0.05^{\circ}$) adds cornering bite without costing straight-line traction. Power distribution, brake balance, anti-roll bars and aero stay at factory default.
+
+  - ABS: ON
+  - Traction Control: Sport
+  - ESP: Sport
+  - Drift Assist: Sport
+  - Load Cell Dial Knob: $75$
+
 ### 2017 Ford GT
 
 The pro-tuned setup optimized for this vehicle firms the game's factory baseline toward the real car's race-bred *Track* mode, with a stiffened, slightly front-biased spring rate (Front: $+6\%$, Rear: $+5\%$) and anti-roll bars (Front: $+5\%$, Rear: $+3\%$) that build in a mild, predictable understeer while keeping the rear axle gripped and preserving a touch of body roll. The dampers are dialed into a firm compression (Front: $+4\%$, Rear: $+5\%$), with the stiffer rear containing squat as the twin-turbo V6 spools, paired with a firmer front rebound (Front: $+5\%$, Rear: $+4\%$) that holds weight over the front tires during the transition back to throttle, while race-spec negative camber (Front: $-0.25^{\circ}$, Rear: $-0.15^{\circ}$) locks down the full contact patch under the active aero's heavy downforce. Finally, a race-standard front brake bias ($55\%$ Front) keeps the Le Mans-bred chassis planted under hard deceleration on the carbon-ceramic brakes and a near-maximum load cell.  
@@ -122,6 +162,16 @@ The pro-tuned setup optimized for this vehicle firms the game's factory baseline
   - Drift Assist: Sport
   - Load Cell Dial Knob: $85$
 
+### 2020 Ford Mustang Shelby GT500 Tribute Edition
+
+The pro-tuned setup optimized for this vehicle firms the game's factory baseline toward the real car's *Track* mode while respecting its heavy, nose-biased mass and supercharged torque, with a forward brake balance ($60\%$ Front) that keeps the rear planted under hard deceleration on the six-piston Brembo brakes. Anti-roll bars are split in a front-biased direction (ARB Front: $+2\%$ Stiff, ARB Rear: $-2\%$ Soft), building in a mild, predictable understeer while the softer rear gains grip to put the $760~\mathrm{hp}$ V8 down cleanly and preserves a touch of body roll. The springs are firmed toward the front (Spring Front: $+4\%$ Stiff, Spring Rear: $+1\%$ Stiff) to control dive and pitch from the heavy nose without unsettling the rear axle. Maximum negative front camber (Front: $-0.25^{\circ}$, Rear: $-0.10^{\circ}$) gives the front tires the bite the front-heavy chassis needs mid-corner. Finally, the dampers are firmed moderately (Compression Front: $+2\%$ Stiff, Compression Rear: $+4\%$ Stiff), with the stiffer rear containing squat as the supercharger's torque arrives, paired with a firmer front rebound (Rebound Front: $+5\%$ Stiff, Rebound Rear: $+2\%$ Stiff) that holds weight over the front tires through the transition back to throttle.
+
+  - ABS: ON
+  - Traction Control: Sport
+  - ESP: Sport
+  - Drift Assist: Sport
+  - Load Cell Dial Knob: $85$
+
 ### 2020 Porsche 911 Carrera 4S Timeless Edition
 
 The pro settings for this vehicle are specifically *no* modifications.
@@ -131,6 +181,40 @@ The pro settings for this vehicle are specifically *no* modifications.
   - ESP: Completely OFF
   - Drift Assist: Sport
   - Load Cell Dial Knob: $90$
+
+### 2021 BMW M4 Competition Coupé
+
+The pro-tuned setup optimized for this vehicle firms the game's factory baseline toward the real car's *M Dynamic Mode* character, with a forward brake balance ($58\%$ Front) that keeps the heavy front-engine coupé stable under hard deceleration and paddle downshifts. Anti-roll bars are stiffened in a front-biased split (ARB Front: $+3\%$ Stiff, ARB Rear: $+1\%$ Stiff) to build in a mild, predictable understeer while keeping the rear axle gripped and preserving a touch of body roll, and the springs follow the same philosophy (Spring Front: $+3\%$ Stiff, Spring Rear: $+2\%$ Stiff) to control pitch and weight transfer without upsetting the rear tires. Negative camber (Front: $-0.20^{\circ}$, Rear: $-0.10^{\circ}$) maximizes the contact patch under sustained cornering loads. Finally, the dampers are firmed lightly (Compression Front: $+1\%$ Stiff, Compression Rear: $+3\%$ Stiff), with the stiffer rear containing squat as the twin-turbo S58's torque arrives, paired with a firmer front rebound (Rebound Front: $+4\%$ Stiff, Rebound Rear: $+2\%$ Stiff) that holds weight over the front tires through the transition back to throttle, while the restrained compression keeps the ride compliant over bumps and curbs.
+
+  - ABS: ON
+  - Traction Control: Sport
+  - ESP: Completely OFF (Sport by default, but OFF with *these* pro settings.)
+  - Drift Assist: Sport
+  - Load Cell Dial Knob: $80$
+
+### 2021 Toyota GR Supra
+
+*Not applicable to other* ***Toyota GR Supra*** *versions.*
+
+The pro-tuned setup for this vehicle stays close to the game's factory baseline to preserve the standard GR Supra's balanced road-car character. A light negative camber (Front: $-0.10^{\circ}$, Rear: $-0.05^{\circ}$) adds a little cornering contact patch without costing straight-line traction, while a gently firmed rebound (Rebound Front: $+2\%$ Stiff, Rebound Rear: $+1\%$ Stiff) keeps the body settled through direction changes and the transition back to throttle. Everything else, including power, brake balance, springs, compression, anti-roll bars and aero, stays at factory default.
+
+  - ABS: ON
+  - Traction Control: Sport
+  - ESP: Sport
+  - Drift Assist: Sport
+  - Load Cell Dial Knob: $75$
+
+### 2021 Toyota GR Supra LBWK Edition
+
+*Not applicable to other* ***Toyota GR Supra*** *versions.*
+
+The pro-tuned setup optimized for this vehicle interprets the GR Supra as Liberty Walk intended it, with a slammed, aggressive stance built around the widebody kit. Evenly stiffened springs (Spring Front: $+5\%$ Stiff, Spring Rear: $+5\%$ Stiff) and compression (Compression Front: $+3\%$ Stiff, Compression Rear: $+3\%$ Stiff) represent a lowered, firmed-up suspension that resists bottoming out, paired with a lightly firmed rebound (Rebound Front: $+2\%$ Stiff, Rebound Rear: $+2\%$ Stiff) that keeps the low body settled through direction changes. Heavy negative camber (Front: $-0.25^{\circ}$, Rear: $-0.20^{\circ}$), a signature of the LB stance, maximizes the contact patch of the wide tires under cornering loads. With the widened track already adding mechanical grip, only the front anti-roll bar is stiffened (ARB Front: $+2\%$ Stiff, ARB Rear: $0\%$), building in a mild, predictable understeer that keeps the turbocharged straight-six manageable on corner exit.
+
+  - ABS: ON
+  - Traction Control: Sport
+  - ESP: Completely OFF (Sport by default, but OFF with *these* pro settings.)
+  - Drift Assist: Sport
+  - Load Cell Dial Knob: $75$
 
 ### 2022 Lotus Emira
 
